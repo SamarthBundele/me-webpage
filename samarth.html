@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samarth, software and GenAI engineer</title>
+<meta name="claude:search" content="Animated personal portfolio for Samarth, a software and GenAI engineer. It has a moving market-signal hero that reacts to the pointer, animated project stats, a timeline, orbiting skills, certifications and contact.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef1ff;--ink:#0e1747;--mute:#4a5282;--blue:#2b3fd6;--gold:#e08a00;--line:#c6ccf0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c1338;--ink:#eef1ff;--mute:#a9b1e0;--blue:#8c9bff;--gold:#ffb627;--line:#2a3570}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1338;--ink:#eef1ff;--mute:#a9b1e0;--blue:#8c9bff;--gold:#ffb627;--line:#2a3570}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:0 20px 60px}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;gap:20px}
+h1{font-size:clamp(4rem,18vw,11rem);line-height:.9;font-weight:800;letter-spacing:-.04em;display:flex}
+h1 span{animation:drop .8s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(-.6em) rotate(-12deg)}}
+.hero p{max-width:34em;font-size:1.2rem;color:var(--mute)}
+canvas{width:100%;height:260px;touch-action:pan-y}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin-bottom:24px}
+h3{font-size:1.4rem;color:var(--blue)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;margin-top:28px}
+.flow b{border:2px solid var(--blue);border-radius:99px;padding:6px 16px}
+.flow i{flex:1;min-width:28px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px);animation:run .6s linear infinite}
+@keyframes run{to{background-position:16px 0}}
+.p{display:grid;grid-template-columns:1fr 2fr;gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line);transition:padding .25s}
+.p:hover{padding-left:14px}
+@media(max-width:620px){.p{grid-template-columns:1fr}}
+.tick{overflow:hidden;white-space:nowrap;background:var(--ink);color:var(--bg);padding:12px 0;font-weight:800;font-size:1.3rem}
+.tick div{display:inline-block;animation:tick 22s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+a{color:var(--blue);font-weight:800}
+a:focus-visible{outline:3px solid var(--gold)}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.35;pointer-events:none}
+#bar{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px);border-bottom:4px solid var(--gold);transform-origin:left;transform:scaleX(0);z-index:9}
+.js h2{clip-path:inset(0 100% 0 0);transition:clip-path .9s}
+.js .in h2{clip-path:inset(0)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.nums strong{font-size:5rem;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.line{list-style:none;padding:0 0 0 28px;position:relative}
+.line:before{content:'';position:absolute;left:4px;top:8px;bottom:8px;width:3px;background:var(--blue);transform-origin:top;transition:transform 1.6s}
+.js .line:before{transform:scaleY(0)}.js .in .line:before{transform:scaleY(1)}
+.line li{position:relative;margin-bottom:24px}
+.line li:before{content:'';position:absolute;left:-30px;top:10px;width:15px;height:15px;border-radius:50%;background:var(--gold);animation:beat 1.8s infinite}
+@keyframes beat{50%{transform:scale(1.5)}}
+.orbit{height:320px;position:relative;margin-bottom:16px;overflow:hidden}
+.orbit span{position:absolute;left:50%;top:50%;white-space:nowrap;font-weight:800;color:var(--blue)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+<h1 aria-label="Samarth"></h1>
+<p>Full Stack GenAI Engineer in Mumbai. I build and deploy AI agents and machine learning models, and provision the cloud they run on.</p>
+<canvas role="img" aria-label="A noisy market line that settles into a clear signal"></canvas>
+<p>Move across the chart to turn noise into signal. It’s illustrative, not market data.</p>
+</div>
+
+<section>
+<h2>By day, at Accenture</h2>
+<p>I joined the DevOps team in January 2026. I provision infrastructure with Terraform and Azure DevOps, work with AWS Lambda, SQS, SNS and API Gateway, and develop GenAI agents.</p>
+<div class="flow"><b>Code</b><i></i><b>Pipeline</b><i></i><b>Terraform</b><i></i><b>AWS</b></div>
+</section>
+
+<section>
+<h2>Things I’ve built</h2>
+<div class="p"><h3>Adultmony</h3><p>A finance and markets education platform focused on market clarity rather than stock tips. Built with React and Vite. <a href="https://adultmony.com" target="_blank" rel="noopener">Visit adultmony.com</a></p></div>
+<div class="p"><h3>Clarity Scanner</h3><p>An NSE intraday scanner with a Python and FastAPI backend, streaming to a React dashboard.</p></div>
+<div class="p"><h3>Accumulation radar</h3><p>A Python pipeline that scores Indian equities for institutional accumulation, stores results in SQLite and schedules reports.</p></div>
+<div class="p"><h3>Jarvis</h3><p>A local AI assistant running Qwen2.5 on Ollama, with speech in and out, tool calling and memory.</p></div>
+</section>
+
+<section>
+<h2>Machine learning projects</h2>
+<div class="nums"><div><strong data-n="92">92%</strong><p>Accuracy classifying plastic bottle materials with TensorFlow and OpenCV, improving recycling efficiency by 25%.</p></div><div><strong data-n="90">90%</strong><p>Gesture recognition accuracy in sign language detection with MediaPipe and OpenCV.</p></div><div><strong data-n="85">85%</strong><p>Mean accuracy forecasting stock prices from historical data with XGBoost.</p></div></div>
+</section>
+
+<section>
+<h2>Journey</h2>
+<ol class="line"><li><h3>Full Stack GenAI Engineer, Accenture</h3><p>January 2026 to present</p></li><li><h3>ML Developer Intern, EI Systems</h3><p>Built predictive models, improving data analysis accuracy by 10% on client projects.</p></li><li><h3>Software Developer Intern, PenguinApps</h3><p>Optimised the codebase, cutting real-time application latency by 15%.</p></li><li><h3>B.Tech in Internet of Things</h3><p>Thakur College of Engineering and Technology, University of Mumbai, 2021 to 2025, CGPA 9.5</p></li></ol>
+</section>
+
+<section>
+<h2>Toolbox</h2>
+<div class="orbit" aria-hidden="true"></div>
+<p>Python, JavaScript, SQL, AWS, Azure DevOps, Terraform, DevSecOps, FastAPI, REST APIs, MongoDB, GitHub, Postman, PyTorch, TensorFlow, LangChain, Hugging Face, LLMs, NLP, AI agents, OpenCV, MediaPipe.</p>
+</section>
+
+<section>
+<h2>Certified</h2>
+<p>Claude Certified Developer – Foundations</p>
+<p>Certified Partner Specialist – Gemini Enterprise Deployment</p>
+<p>Building LLM Applications with Prompt Engineering</p>
+</section>
+
+<section>
+<h2>Say hello</h2>
+<p><a href="mailto:samarthbundele75@gmail.com">samarthbundele75@gmail.com</a></p>
+</section>
+</main>
+<div class="tick" aria-hidden="true"><div id="t"></div></div>
+<script>
+const h=document.querySelector('h1');
+[..."Samarth"].forEach((c,i)=>{const s=document.createElement('span');s.textContent=c;s.style.animationDelay=i*.08+'s';h.append(s)});
+document.getElementById('t').textContent='Python ✦ React ✦ AWS ✦ Terraform ✦ GenAI agents ✦ FastAPI ✦ '.repeat(8);
+const cv=document.querySelector('canvas'),x=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,focus=.55,target=.55,t=0;
+function size(){const d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)}
+function move(e){const r=cv.getBoundingClientRect();target=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))}
+cv.addEventListener('pointermove',move);cv.addEventListener('pointerdown',move);
+const wave=u=>H*(.7-.4*u)+Math.sin(u*9+t)*H*.09+Math.sin(u*23-t*1.7)*H*.035;
+function draw(){
+const css=getComputedStyle(document.documentElement),col=n=>css.getPropertyValue(n);
+focus+=(target-focus)*.08;t+=.015;x.clearRect(0,0,W,H);
+const split=focus*W;
+for(let p=4;p<split;p+=11){const u=p/W,n=Math.sin(p*12.9+t*3)*H*.13,y=wave(u)+n;
+x.fillStyle=x.strokeStyle=n<0?col('--blue'):col('--mute');
+x.fillRect(p-3,y-8,6,16+Math.abs(n)*.3);x.beginPath();x.moveTo(p,y-20);x.lineTo(p,y+28);x.stroke()}
+x.beginPath();for(let p=split;p<=W;p+=4)x.lineTo(p,wave(p/W));
+x.strokeStyle=col('--gold');x.lineWidth=4;x.stroke();x.lineWidth=1;
+x.strokeStyle=col('--ink');x.beginPath();x.moveTo(split,0);x.lineTo(split,H);x.stroke();
+x.fillStyle=col('--gold');x.beginPath();x.arc(W-7,wave((W-7)/W),6+Math.sin(t*6)*2,0,7);x.fill();
+if(!still)requestAnimationFrame(draw)}
+size();addEventListener('resize',()=>{size();if(still)draw()});draw();
+const bar=document.createElement('div'),net=document.createElement('canvas');bar.id='bar';net.id='net';document.body.append(bar,net);
+addEventListener('scroll',()=>bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight||1)})`,{passive:true});
+const g=net.getContext('2d'),dots=Array.from({length:45},()=>[Math.random(),Math.random(),(Math.random()-.5)/1500,(Math.random()-.5)/1500]);
+const orbit=document.querySelector('.orbit');
+const tags=['Python','AWS','Terraform','LangChain','PyTorch','FastAPI','OpenCV','LLMs','TensorFlow','SQL','MongoDB','React'].map(n=>{const s=document.createElement('span');s.textContent=n;orbit.append(s);return s});
+function amb(ms){
+const w=net.width=innerWidth,h=net.height=innerHeight;
+g.fillStyle=g.strokeStyle=getComputedStyle(document.body).getPropertyValue('--blue');
+dots.forEach((d,i)=>{d[0]=(d[0]+d[2]+1)%1;d[1]=(d[1]+d[3]+1)%1;const ax=d[0]*w,ay=d[1]*h;g.beginPath();g.arc(ax,ay,2.5,0,7);g.fill();
+dots.slice(i+1).forEach(e=>{if(Math.hypot(ax-e[0]*w,ay-e[1]*h)<130){g.beginPath();g.moveTo(ax,ay);g.lineTo(e[0]*w,e[1]*h);g.stroke()}})});
+const R=Math.min(orbit.clientWidth/2-55,300);
+tags.forEach((s,i)=>{const a=i/tags.length*6.283+ms/4000,z=Math.sin(a);s.style.transform=`translate(-50%,-50%) translate(${Math.cos(a)*R}px,${z*120}px) scale(${1+z*.35})`;s.style.opacity=.65+z*.35});
+if(!still)requestAnimationFrame(amb)}
+amb(0);
+if(!still&&'IntersectionObserver' in window){document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add('in');
+e.target.querySelectorAll('[data-n]').forEach(el=>{let k=0;const step=()=>{k++;el.textContent=Math.round(el.dataset.n*k/60)+'%';if(k<60)requestAnimationFrame(step)};step()})}),{threshold:.15});
+document.querySelectorAll('section').forEach(s=>io.observe(s))}
+</script>
+</body>
+</html>
