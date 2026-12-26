@@ -1,5 +1,6 @@
 {
   // Amplify Gen 3 config — plain static site, no build step needed
+  "name": "me-webpage",
   "deploy": {
     "type": "static",
     "install": "echo 'static site — no install'",
