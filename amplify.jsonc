@@ -1,10 +1,11 @@
 {
-  // Amplify Gen 3 config — plain static site, no build step needed
+  // Amplify Gen 3 config — plain static site, no build step needed.
+  // There is no package.json. The build just copies index.html into dist/
+  // so Amplify has an output_directory to upload.
   "name": "me-webpage",
   "deploy": {
-    "type": "static",
-    "install": "echo 'static site — no install'",
-    "build": "echo 'static site — no build'",
-    "output": "."
+    "install": "echo 'no dependencies'",
+    "build": "mkdir -p dist && cp index.html dist/",
+    "output_directory": "dist"
   }
 }
